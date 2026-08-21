@@ -1,0 +1,26 @@
+---
+title: "Titolo del post"
+description: "Una descrizione breve per indice e social preview."
+date: "2026-08-20"
+category: "Architettura"
+tags: ["typescript", "design"]
+featured: false
+---
+
+Scrivi qui l’introduzione.
+
+## Un sottotitolo
+
+Testo con **grassetto**, *corsivo* e [link](https://example.com).
+
+![Descrizione accessibile](/images/posts/nome-immagine.jpg)
+
+```mermaid
+flowchart LR
+  A[Idea] --> B[Codice]
+  B --> C[Feedback]
+```
+
+```ts
+export const answer = 42;
+```
